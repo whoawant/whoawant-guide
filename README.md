@@ -1,2 +1,31 @@
-# whoawant-guide
-机场推荐与海外数字服务决策指南｜哇选出海 whoawant.com
+# 机场推荐 2026｜科学上网客户端汇总与场景选购指南
+
+中文用户选机场、配客户端、用 ChatGPT/Claude/Netflix 的决策指南：实测数据、价格核对、风险观察，公开返佣披露。完整榜单与监测数据在主站：https://whoawant.com
+
+> 披露：本站含联盟推广链接，通过链接注册本站可能获得佣金，你的价格不受影响。评分规则与下架记录公开。
+
+## 一句话结论
+第一次买机场只买月付；不买终身套餐；主力加备用两家。先看晚高峰实测，再决定续费。
+
+## 按场景选
+- 用 ChatGPT / Claude / Cursor：看 AI 解锁与 IP 纯净度
+- 看 Netflix / Disney+：看非自制剧解锁与晚高峰带宽
+- 学生/便宜：按每 GB 单价排序
+- 不限设备/不限时流量包：适合多设备与用量不规律
+
+## 客户端汇总（官方下载）
+| 平台 | 客户端 | 说明 |
+|---|---|---|
+| Windows | Clash Verge Rev / v2rayN / sing-box | 新手优先 Clash Verge Rev |
+| Android | Clash Meta / v2rayNG / sing-box | |
+| iOS | Shadowrocket（小火箭）/ Stash / sing-box | 需非大陆区 Apple ID |
+| macOS | Clash Verge Rev / Surge / sing-box | |
+| Linux | Clash Verge Rev / sing-box | |
+| 软路由 | OpenClash / PassWall | OpenWrt |
+
+## 数据
+- 每日官网可达性监测：data/monitoring.csv（即将上线）
+- 价格与优惠码每月核对，核对日期标注在主站对应页面
+
+## 风险提示
+开业不到一年却大推长期套餐、突然低价终身套餐、客服消失、频繁换域名——出现这些信号先停充值、切备用。详见主站风险观察页。
