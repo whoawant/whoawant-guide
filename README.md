@@ -23,6 +23,14 @@
 | Linux | Clash Verge Rev / sing-box | |
 | 软路由 | OpenClash / PassWall | OpenWrt |
 
+## 已核实入口（2026-12-16 核对）
+| 服务 | 官网入口 | 参考价 | 说明 |
+|---|---|---|---|
+| 光速云（gscloud系统） | https://gscloud.icu/#/register?code=EdoJPY9Z | 100GB ¥12/月起（第三方参考） | 2022年起，通用订阅；注意同名另一家为不同系统 |
+| 星岛梦 | https://saj6d9sa.xingdaomenzt.ink/#/?code=TJT0j1G3 | 150GB ¥25/月（第三方参考） | 通用订阅，面板域名可能轮换，邀请码 TJT0j1G3 |
+
+晚高峰与解锁实测进行中，数据更新在主站 https://whoawant.com/airport/
+
 ## 数据
 - 每日官网可达性监测：data/monitoring.csv（即将上线）
 - 价格与优惠码每月核对，核对日期标注在主站对应页面
