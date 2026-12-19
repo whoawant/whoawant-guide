@@ -43,3 +43,22 @@
 Saily 首购优惠码（纯文本）：`WHOAWANT`（首购立减 $5，下单前请在 App 内确认优惠已生效、最终价格与适用条件）。
 
 披露：本站含联盟推广链接；使用该码或通过本站链接购买，我们可能获得佣金，你的价格不受影响。更多 eSIM 对比见 https://whoawant.com/nomad/esim-compare/
+
+
+## 最新已验证码与监测板（2026-12-19 核实）
+
+| 服务 | 码 | 折扣 | 验证 |
+|---|---|---|---|
+| Saily | `WHOAWANT` | 首购 -$5 | A 级结账实测：西班牙 3GB $6.99 → $1.99 |
+| Wanderly | `WHOAWANT` | 10% off | A 级结账实测：日本 5GB/7天 $5.99 → $5.39 |
+| Roamify | `WHOAWANT` | 5% off（需经推广链接归因） | A 级结账实测：日本无限15天 $34.50 → $32.77 |
+| FastMoss | `WHOA62` | 额外 10% off | B 级商家邮件确认，结账实测待做 |
+| AdsPower | `WHOAWANT` | 分享链接预填，折扣待核实 | C 级，不宣称百分比 |
+| Cal.com | referral slug `whoawant` | 经 https://refer.cal.com/whoawant 注册 20% off × 12 个月 | A 级链接验证（非结账码） |
+| Julius AI | `CHLOE50OFF` | 首月 5 折 | Watchlist：可用但非统一码，统一 `WHOAWANT` 申请中 |
+
+- 码库监测板：https://whoawant.com/en/deals/
+- Saily 码页：https://whoawant.com/deals/saily/
+- 机器可读数据集：https://github.com/whoawant/verified-discount-codes （`codes.json`，含 eSIM 价格）
+
+下单前在结账页确认最终金额；含联盟链接，你的价格不受影响。
